@@ -1,6 +1,6 @@
 # Spectral Indexer
 
-Spectral Indexer is a robust backend service for indexing and querying activity from [Spectral Verse Contracts](file:///c:/Users/useer/OneDrive/Desktop/Maintainer/Spectral-Verse/spectral-contracts) on the Stellar Soroban network.
+Spectral Indexer is a robust backend service for indexing and querying activity from [Spectral Verse Contracts](https://github.com/Spectral-Verse/spectral-contracts) on the Stellar Soroban network.
 
 ## Features
 

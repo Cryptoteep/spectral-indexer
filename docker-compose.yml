@@ -7,7 +7,7 @@ services:
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
-      POSTGRES_DB: spectra_indexer
+      POSTGRES_DB: spectral_indexer
     ports:
       - '5432:5432'
     volumes:
@@ -17,7 +17,7 @@ services:
     build: .
     restart: always
     environment:
-      DATABASE_URL: "postgresql://postgres:postgres@db:5432/spectra_indexer?schema=public"
+      DATABASE_URL: "postgresql://postgres:postgres@db:5432/spectral_indexer?schema=public"
     depends_on:
       - db
 
